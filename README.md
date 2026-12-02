@@ -6,10 +6,6 @@ A [helm](https://helm.sh) plugin that uses impersonating to execute helm-command
 
 
 
-For questions or suggestions you are welcome to join us at our myCloudogu [community forum](https://community.cloudogu.com/c/kubernetes/54).
-
-[![Discuss it on myCloudogu](https://static.cloudogu.com/static/images/discuss-it.png)](https://community.cloudogu.com/c/kubernetes/54)
-
 ## Installation
 
 Install the plugin using the built-in plugin manager (see [releases](https://github.com/cloudogu/helm-sudo/releases)  for latest version):
